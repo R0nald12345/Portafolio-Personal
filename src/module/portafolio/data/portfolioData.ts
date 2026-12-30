@@ -305,6 +305,7 @@ export const PROJECTS: ProjectItem[] = [
       'DevSecOps',
     ],
     repoVisibility: 'private',
+    liveUrl: 'https://www.aeisoftware.com/',
     // Agrega tus capturas aquí: ['/proyectos/aei-software/panel.png']
     images: [],
   },
@@ -329,6 +330,7 @@ export const PROJECTS: ProjectItem[] = [
       'Docker',
     ],
     repoVisibility: 'private',
+    liveUrl: 'https://telko18.aeisoftware.com/',
     // Agrega tus capturas aquí: ['/proyectos/telko-vision/grilla.png']
     images: [],
   },
